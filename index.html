@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bayou Deals Daily shares retro gaming finds: cartridge battery tools, console upgrades, and gaming room picks. Every button opens an Amazon search.">
+  <meta name="theme-color" content="#031f2f">
+  <title>Bayou Deals Daily | Retro Gaming Finds &amp; Deals</title>
+  <style>
+    :root {
+      --ink: #031f2f;
+      --ink-2: #052c3d;
+      --panel: #0a3a4b;
+      --panel-deep: #062a3b;
+      --teal: #0e7b80;
+      --teal-bright: #78d9cf;
+      --amber: #f3b64d;
+      --amber-soft: #ffd68a;
+      --cream: #fbf4e4;
+      --muted: #c6d7d6;
+      --line: rgba(128, 217, 207, 0.2);
+      --shadow: 0 18px 40px rgba(0, 12, 20, 0.32);
+      --radius: 20px;
+      --max: 1120px;
+      --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-display: Georgia, "Times New Roman", serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      border-top: 5px solid var(--amber);
+      background:
+        radial-gradient(60rem 32rem at 88% -8%, rgba(31, 164, 160, 0.3), transparent 62%),
+        radial-gradient(44rem 26rem at -12% 32%, rgba(243, 182, 77, 0.1), transparent 66%),
+        linear-gradient(180deg, #031f2f 0%, #053243 48%, #031d2b 100%);
+      color: var(--cream);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--amber);
+      color: #062331;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 100;
+      padding: 0.7rem 1rem;
+      border-radius: 10px;
+      background: var(--cream);
+      color: #052331;
+      font-weight: 800;
+      text-decoration: none;
+      transform: translateY(-200%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--cream);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    .hero {
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 1.5rem;
+      align-items: center;
+      padding-block: 1.75rem 2rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin: 0;
+      color: var(--amber-soft);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 1.8rem;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--amber);
+    }
+
+    h1 {
+      max-width: 12ch;
+      margin: 0.55rem 0 0.7rem;
+      color: var(--cream);
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 13vw, 5.6rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+      text-wrap: balance;
+    }
+
+    .tagline {
+      max-width: 34rem;
+      margin: 0 0 1.2rem;
+      color: var(--muted);
+      font-size: clamp(1.04rem, 2.2vw, 1.22rem);
+      line-height: 1.55;
+    }
+
+    .disclosure {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      max-width: 42rem;
+      margin: 0 0 0.9rem;
+      padding: 0.8rem 1rem;
+      border: 1px solid rgba(243, 182, 77, 0.45);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 14px 14px 0;
+      background: rgba(243, 182, 77, 0.12);
+    }
+
+    .disclosure-label {
+      color: var(--amber-soft);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .disclosure p {
+      margin: 0;
+      color: var(--cream);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .hero-note {
+      max-width: 40rem;
+      margin: 0 0 1.3rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0.75rem 1.25rem;
+      border-radius: 999px;
+      background: var(--amber);
+      color: #062331;
+      font-size: 0.95rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(0, 10, 18, 0.28);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .hero-cta:hover {
+      background: var(--amber-soft);
+      transform: translateY(-2px);
+    }
+
+    .hero-art {
+      position: relative;
+      width: 100%;
+      max-width: 370px;
+      margin-inline: auto;
+    }
+
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      inset: 12% 8%;
+      z-index: -1;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(243, 182, 77, 0.24), transparent 66%);
+      filter: blur(18px);
+    }
+
+    .hero-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 22px 26px rgba(0, 10, 18, 0.36));
+    }
+
+    .section-nav {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: rgba(3, 24, 35, 0.46);
+    }
+
+    .section-nav .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      padding-block: 0.8rem;
+    }
+
+    .section-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(10, 58, 75, 0.62);
+      color: var(--cream);
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .section-nav a:hover {
+      border-color: rgba(120, 217, 207, 0.55);
+      background: rgba(14, 123, 128, 0.42);
+    }
+
+    main {
+      padding-bottom: 1rem;
+    }
+
+    .deals-section {
+      padding-block: 2.65rem 0.6rem;
+      scroll-margin-top: 1rem;
+    }
+
+    .deals-section + .deals-section {
+      margin-top: 2.2rem;
+      padding-top: 2.65rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 0.85rem;
+      align-items: start;
+      margin-bottom: 1.15rem;
+    }
+
+    .section-number {
+      display: grid;
+      place-items: center;
+      width: 2.5rem;
+      height: 2.5rem;
+      border: 1px solid rgba(243, 182, 77, 0.45);
+      border-radius: 12px;
+      background: rgba(243, 182, 77, 0.1);
+      color: var(--amber-soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .kicker {
+      margin: 0.05rem 0 0.3rem;
+      color: var(--teal-bright);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 0.45rem;
+      color: var(--cream);
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 5.5vw, 2.8rem);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      text-wrap: balance;
+    }
+
+    .section-intro {
+      max-width: 46rem;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .section-note {
+      margin: 0 0 1.2rem;
+      padding: 0.75rem 0.95rem;
+      border: 1px dashed rgba(120, 217, 207, 0.3);
+      border-radius: 12px;
+      background: rgba(6, 42, 59, 0.72);
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .section-note strong {
+      color: var(--cream);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1rem;
+    }
+
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      overflow: hidden;
+      padding: 1.25rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(160deg, rgba(12, 66, 84, 0.95), rgba(5, 39, 54, 0.96));
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--amber), rgba(243, 182, 77, 0) 78%);
+      opacity: 0.9;
+    }
+
+    .card:hover {
+      border-color: rgba(120, 217, 207, 0.48);
+      box-shadow: 0 22px 46px rgba(0, 10, 18, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      margin: 0.1rem 0 0;
+      color: var(--cream);
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+      text-wrap: balance;
+    }
+
+    .card p {
+      flex: 1 1 auto;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      margin-top: 0.35rem;
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      background: var(--amber);
+      color: #062331;
+      font-size: 0.94rem;
+      font-weight: 800;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--amber-soft);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn:focus-visible {
+      border-radius: 12px;
+      outline-offset: 4px;
+    }
+
+    .site-footer {
+      margin-top: 3rem;
+      padding-block: 2rem 2.5rem;
+      border-top: 1px solid rgba(243, 182, 77, 0.32);
+      background: rgba(2, 17, 26, 0.72);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .footer-brand {
+      margin: 0 0 0.25rem;
+      color: var(--cream);
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .site-footer p {
+      max-width: 52rem;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.89rem;
+      line-height: 1.55;
+    }
+
+    .site-footer .footer-disclosure {
+      color: var(--cream);
+    }
+
+    @media (min-width: 640px) {
+      .wrap {
+        width: min(var(--max), calc(100% - 3rem));
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.1rem;
+      }
+
+      .hero-grid {
+        padding-block: 2.25rem 2.5rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.18fr) minmax(280px, 0.82fr);
+        gap: 2.5rem;
+        padding-block: 3.4rem 3rem;
+      }
+
+      .hero-art {
+        max-width: 430px;
+      }
+
+      .card-grid {
+        gap: 1.2rem;
+      }
+    }
+
+    @media (min-width: 980px) {
+      .card-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+
+      .card:hover,
+      .hero-cta:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Retro gaming finds &amp; deals</p>
+        <h1>Bayou Deals Daily</h1>
+        <p class="tagline">Retro gaming finds and deals for cartridge repairs, console upgrades, and your gaming room.</p>
+        <div class="disclosure" role="note" aria-label="Affiliate disclosure">
+          <span class="disclosure-label">Affiliate disclosure</span>
+          <p>As an Amazon Associate I earn from qualifying purchases.</p>
+        </div>
+        <p class="hero-note">Every button opens an Amazon search for that item. Check each listing for the current price, details, and compatibility before you buy.</p>
+        <a class="hero-cta" href="#battery-rescue">Browse the finds</a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg class="hero-svg" viewBox="0 0 460 380" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#2aa6a0" stop-opacity=".58"/>
+              <stop offset="1" stop-color="#0a3747" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="cart" x1="118" y1="48" x2="308" y2="330" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#14707c"/>
+              <stop offset="1" stop-color="#063344"/>
+            </linearGradient>
+            <linearGradient id="label" x1="140" y1="96" x2="286" y2="224" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#fbf1dc"/>
+              <stop offset="1" stop-color="#e5d2ae"/>
+            </linearGradient>
+          </defs>
+
+          <circle cx="230" cy="190" r="174" fill="url(#halo)"/>
+
+          <g stroke="#f3b64d" stroke-width="2" opacity=".32" stroke-linecap="round">
+            <path d="M42 286c36-16 72-16 108 0"/>
+            <path d="M24 304c52-24 104-24 156 0"/>
+            <path d="M318 64c28-12 56-12 84 0"/>
+          </g>
+
+          <g transform="rotate(-7 230 190)">
+            <rect x="118" y="48" width="190" height="282" rx="22" fill="url(#cart)" stroke="#7ddcd2" stroke-width="3"/>
+            <path d="M118 84c0-21 17-36 38-36h114c21 0 38 15 38 36v22H118V84Z" fill="#0a4352"/>
+            <rect x="140" y="98" width="146" height="128" rx="12" fill="url(#label)" stroke="#f3b64d" stroke-width="3"/>
+            <rect x="156" y="116" width="74" height="10" rx="5" fill="#0b3948"/>
+            <rect x="156" y="138" width="110" height="6" rx="3" fill="#0b3948" opacity=".55"/>
+            <rect x="156" y="152" width="90" height="6" rx="3" fill="#0b3948" opacity=".4"/>
+            <rect x="156" y="184" width="44" height="20" rx="6" fill="#e1a038"/>
+            <circle cx="264" cy="194" r="10" fill="#0b3948" opacity=".85"/>
+            <rect x="150" y="256" width="126" height="8" rx="4" fill="#052b3a" opacity=".7"/>
+            <rect x="150" y="274" width="86" height="8" rx="4" fill="#052b3a" opacity=".55"/>
+            <path d="M145 306h136" stroke="#f3b64d" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+          </g>
+
+          <g transform="translate(344 270)">
+            <circle r="56" fill="#ecf1f0" stroke="#f3b64d" stroke-width="3"/>
+            <circle r="46" fill="none" stroke="#b5c1c2" stroke-width="2"/>
+            <g stroke="#82979a" stroke-width="2" opacity=".8">
+              <path d="M-20-12h40"/>
+              <path d="M-20 0h40"/>
+              <path d="M-20 12h40"/>
+            </g>
+            <rect x="-39" y="27" width="78" height="24" rx="8" fill="#0b4352"/>
+            <text x="0" y="44" text-anchor="middle" fill="#f8edd8" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing=".6">CR2032</text>
+          </g>
+
+          <g fill="#f6bd58">
+            <path d="M82 88l5 15 15 5-15 5-5 15-5-15-15-5 15-5 5-15Z"/>
+            <path d="M392 136l3 9 9 3-9 3-3 9-3-9-9-3 9-3 3-9Z"/>
+            <circle cx="74" cy="212" r="4"/>
+            <circle cx="402" cy="68" r="5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <nav class="section-nav" aria-label="Jump to a section">
+    <div class="wrap">
+      <a href="#battery-rescue">Battery rescue</a>
+      <a href="#retro-upgrades">Retro upgrades</a>
+      <a href="#gaming-room">Gaming room</a>
+    </div>
+  </nav>
+
+  <main id="main" class="wrap">
+    <section class="deals-section" id="battery-rescue" aria-labelledby="battery-rescue-title">
+      <div class="section-heading">
+        <div class="section-number" aria-hidden="true">01</div>
+        <div>
+          <p class="kicker">Open, check, replace</p>
+          <h2 id="battery-rescue-title">Cartridge Battery Rescue Kit</h2>
+          <p class="section-intro">Coin cells and tools for a cartridge battery swap.</p>
+        </div>
+      </div>
+
+      <p class="section-note"><strong>Before you buy:</strong> Battery type and screw size vary by cartridge and console. Check your model first.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>CR2032 tabbed batteries</h3>
+          <p>For cartridge battery swaps that call for a tabbed CR2032 coin cell.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=CR2032%20tabbed%20batteries&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>CR2025 batteries</h3>
+          <p>For cartridge battery swaps that call for a CR2025 coin cell.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=CR2025%20batteries&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Gamebit screwdriver set</h3>
+          <p>For opening cartridges and consoles that use gamebit screws.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=gamebit%20screwdriver%20set&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Soldering iron kit</h3>
+          <p>For removing and fitting battery tabs when you solder your own replacement.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=soldering%20iron%20kit&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Multimeter</h3>
+          <p>For checking battery voltage before and after a cartridge battery swap.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=multimeter&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Isopropyl alcohol and swabs</h3>
+          <p>For cleaning battery contacts and grime around a cartridge.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=isopropyl%20alcohol%20and%20swabs&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="deals-section" id="retro-upgrades" aria-labelledby="retro-upgrades-title">
+      <div class="section-heading">
+        <div class="section-number" aria-hidden="true">02</div>
+        <div>
+          <p class="kicker">Connect and play</p>
+          <h2 id="retro-upgrades-title">Retro Gaming Upgrades</h2>
+          <p class="section-intro">Upgrades for older consoles and their controllers.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>HDMI adapter for retro consoles</h3>
+          <p>For connecting an older console to a TV with an HDMI input.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=HDMI%20adapter%20for%20retro%20consoles&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Wireless retro controller</h3>
+          <p>For playing without a controller cable stretched across the room.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=wireless%20retro%20controller&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Cartridge cleaning kit</h3>
+          <p>For cleaning cartridge contacts and the slots around them.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=cartridge%20cleaning%20kit&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="deals-section" id="gaming-room" aria-labelledby="gaming-room-title">
+      <div class="section-heading">
+        <div class="section-number" aria-hidden="true">03</div>
+        <div>
+          <p class="kicker">Light and tidy</p>
+          <h2 id="gaming-room-title">Gaming Room Finds</h2>
+          <p class="section-intro">Lighting, storage, and cable control for a play space.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>LED strip lights</h3>
+          <p>For adding ambient light behind a shelf, desk, or game display.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=LED%20strip%20lights&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Controller charging dock</h3>
+          <p>For storing and charging controllers in one place.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=controller%20charging%20dock&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+
+        <article class="card">
+          <h3>Cable management kit</h3>
+          <p>For grouping console, TV, and controller cables.</p>
+          <a class="btn" href="https://www.amazon.com/s?k=cable%20management%20kit&tag=bayoudealsdai-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">Bayou Deals Daily</p>
+      <p class="footer-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p>Prices change; check Amazon for current price.</p>
+    </div>
+  </footer>
+</body>
+</html>
