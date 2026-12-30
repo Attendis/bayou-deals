@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /bayou-deals/
+
+Sitemap: https://attendis.github.io/bayou-deals/sitemap.xml

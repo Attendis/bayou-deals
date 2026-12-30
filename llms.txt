@@ -1,0 +1,59 @@
+# Bayou Deals Daily by Cajun Gamers
+
+> Louisiana/Acadiana retro gaming deals, buying guides, Cajun kitchen finds, gift ideas, and official Cajun Gamers merch. Content-first: guides explain the problem and what to look for before linking products.
+
+## Important disclosure
+As an Amazon Associate I earn from qualifying purchases. Amazon links on this site are affiliate links and may earn a commission at no extra cost to the buyer. Prices and availability on Amazon change; check the current price on Amazon before buying. Merch prices below were the listed store prices when this file was updated (2026-12-30); confirm on the store page.
+
+## Main page
+- [Bayou Deals Daily home](https://attendis.github.io/bayou-deals/): Top retro picks, merch, affiliate deal sections, and buying guides.
+
+## Sections
+- [Top 3 Retro Gaming Picks](https://attendis.github.io/bayou-deals/#top-picks)
+- [Shop Cajun Gamers Merch](https://attendis.github.io/bayou-deals/#merch)
+- [Cartridge Battery Fix & Rescue Kit](https://attendis.github.io/bayou-deals/#battery-rescue)
+- [Retro Gaming Upgrades & Console Accessories](https://attendis.github.io/bayou-deals/#retro-upgrades)
+- [Big-Ticket Bayou Picks](https://attendis.github.io/bayou-deals/#big-ticket)
+- [Gaming Room Finds](https://attendis.github.io/bayou-deals/#gaming-room)
+- [Presents for Your Wife](https://attendis.github.io/bayou-deals/#wife-gifts)
+- [Retro Controllers, CRT & HDMI Upgrades](https://attendis.github.io/bayou-deals/#controllers-hdmi)
+- [Game Cartridge Storage & Display](https://attendis.github.io/bayou-deals/#cartridge-storage)
+- [Cajun Kitchen & Game Night Finds](https://attendis.github.io/bayou-deals/#cajun-kitchen)
+- [Gamer Dad & Paw Paw Gifts](https://attendis.github.io/bayou-deals/#dad-gifts)
+- [Retro & Cajun Buying Guides](https://attendis.github.io/bayou-deals/#guides)
+- [Follow Cajun Gamers](https://attendis.github.io/bayou-deals/#follow)
+
+## Buying guides
+- [Cartridge Battery Fix](https://attendis.github.io/bayou-deals/#guide-battery)
+- [Retro HDMI](https://attendis.github.io/bayou-deals/#guide-hdmi)
+- [Cartridge Storage & Display](https://attendis.github.io/bayou-deals/#guide-storage)
+- [Gamer Dad & Paw Paw Gifts](https://attendis.github.io/bayou-deals/#guide-dad)
+- [Presents for Your Wife](https://attendis.github.io/bayou-deals/#guide-wife)
+- [Cajun Gumbo Pot & Kitchen](https://attendis.github.io/bayou-deals/#guide-gumbo)
+- [Retro Controller Buying Guide](https://attendis.github.io/bayou-deals/#guide-controller)
+- [CRT Setup Guide](https://attendis.github.io/bayou-deals/#guide-crt)
+- [Rain Sleep Setup](https://attendis.github.io/bayou-deals/#guide-rain)
+
+## Official merch (own store, listed prices)
+- [Cajun Gamers tee](https://stores.ninjapod.com/cajun-gamers/products/9c5bf5f4-e52f-4585-bfbe-de77c8dbef46): from $18.18 USD
+- [3 amigos tee](https://stores.ninjapod.com/cajun-gamers/products/7b0a8006-222a-4bb2-a450-921379c9abf5): from $17.71 USD
+- [Twitch Aff tee](https://stores.ninjapod.com/cajun-gamers/products/884e2139-0e80-4502-bee9-c134e4a22f2c): from $15.37 USD
+- [Bayou Billiards Gator tee](https://stores.ninjapod.com/cajun-gamers/products/a4f65138-7288-4b0c-a338-3dfbd19524c7): from $24.99 USD
+- [Classically Trained Acadiana tee](https://stores.ninjapod.com/cajun-gamers/products/47e82895-b324-41e0-bc44-30909b25fa34): from $24.99 USD
+- [I Paused My Crawfish Boil To Be Here tee](https://stores.ninjapod.com/cajun-gamers/products/c31eaa47-d9b2-49e5-b9b3-facff7568864): from $24.99 USD
+- [Paw Paw I Fix Cartridges And Stuff tee](https://stores.ninjapod.com/cajun-gamers/products/ad0025b1-4140-49a9-93fd-0ed0134baa7c): from $24.99 USD
+- [Awesome Like My Maw Maw tee](https://stores.ninjapod.com/cajun-gamers/products/45e30604-5db9-4f63-9fde-cf988abc9aff): from $24.99 USD
+- [Please Be Patient I'm From The Cartridge Era tee](https://stores.ninjapod.com/cajun-gamers/products/2d98c5c3-8339-4180-b294-7a7232c19326): from $24.99 USD
+- [Husband Dad Paw Paw Gamer Legend tee](https://stores.ninjapod.com/cajun-gamers/products/47e36192-43b7-4419-a32f-b78149286978): from $24.99 USD
+
+## Affiliate categories (Amazon search links, no fixed price claimed)
+- Cartridge battery rescue: tabbed CR2032/CR2025 batteries, gamebit screwdrivers, soldering kits, multimeters, cleaning supplies.
+- Retro setup: HDMI adapters/scalers, wired and wireless retro controllers, cartridge cleaning and storage.
+- Gaming room and big-ticket picks: chairs, monitors, headsets, lighting, cable management.
+- Cajun kitchen and gifts: seasoning, cast iron gumbo pots, crawfish boil pots, dad/Paw Paw gifts, presents for your wife.
+
+## Social
+- Instagram/TikTok: @thecajungamers
+- X: @TheCajunGamers
+- YouTube: @TheCajunGamers and @BayouRainSleep
+- Pinterest: Bayou Deals Daily (pinterest.com/cajungamers)
